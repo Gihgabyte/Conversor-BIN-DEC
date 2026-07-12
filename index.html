@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+
+</head>
+<body>
+    <main>
+
+        <h1>Conversor</h1>
+
+        <form id="formConversor">
+
+            <div class="entrada" id="entrada">
+
+                <div class="campo" id="campoBinario">
+
+                    <label for="binario">Binário</label>
+
+                    <input
+                        type="text"
+                        id="binario"
+                        maxlength="32"
+                        autocomplete="off"
+                        placeholder="Digite um número binário"
+                    >
+
+                </div>
+
+                <button type="button" id="troca">
+                    ⇄
+                </button>
+
+                <div class="campo" id="campoDecimal">
+
+                    <label for="decimal">Decimal</label>
+
+                    <input
+                        type="text"
+                        id="decimal"
+                        maxlength="32"
+                        autocomplete="off"
+                        placeholder="Seu resultado aparecerá aqui!"
+                        readonly
+                    >
+
+                </div>
+
+            </div>
+
+            <button class="submit" type="submit">
+                Converter
+            </button>
+
+        </form>
+
+    </main>
+    <script src="script.js" ></script>
+</body>
+</html>
